@@ -1,8 +1,8 @@
 ### Hi, I'm Martim (Stormy)👋
 
-Full-stack software engineer from Portugal. I care about the details you feel but rarely notice: fast, accessible interfaces backed by simple, well-designed systems that are cheap to run.
+Full-stack software engineer from Porto, Portugal. I care about the details you feel but rarely notice: fast, accessible interfaces backed by simple, well-designed systems that are cheap to run.
 
-Currently studying **Electrical & Computer Engineering** and previously studied **Computer Science**
+Currently studying **Electrical & Computer Engineering** and previously studied **Computer Science**.
 
 Founder of [**StormyBlox Studios**](https://www.roblox.com/communities/520101397), where I created [**Chess&Co!**](https://www.roblox.com/games/125547830161784/Chess-Co), a chess game on Roblox.
 
