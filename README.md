@@ -17,7 +17,7 @@ Founder of [**StormyBlox Studios**](https://www.roblox.com/communities/520101397
 |---|---|---|
 | [**Orbit**](https://github.com/Stormyy14/orbitline) | A thumb-first Android browser with an orbit start page, spaces, ghost tabs and on-device tracker blocking. | Kotlin · Jetpack Compose |
 | [**mcorreia.me**](https://mcorreia.me) | My portfolio, with more projects, case studies and experience. | React · TypeScript · Cloudflare |
-| **Chess&Co!** | A chess game on Roblox with cross-server matchmaking, bots, puzzles, lessons and move-by-move game reviews. | Luau · Rojo |
+| [**Chess&Co!**](https://www.roblox.com/games/125547830161784/Chess-Co) | A chess game on Roblox with cross-server matchmaking, bots, puzzles, lessons and move-by-move game reviews. | Luau · Rojo |
 
 #### Tools I reach for
 
